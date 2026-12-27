@@ -1,0 +1,8 @@
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.blend
+*.blend1
+.env
+.DS_Store
