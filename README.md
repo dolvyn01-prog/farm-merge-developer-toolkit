@@ -37,7 +37,24 @@ CONTRIBUTING.md
 Copy the modules from `src/` into ModuleScripts. Require the modules from your
 scripts and pass your own configuration values. No game-specific prices,
 earnings, assets, or player data are included.
+## Examples
 
+The `examples/` folder contains practical examples demonstrating how to use the toolkit modules.
+
+### Basic usage
+
+See [`examples/BasicUsage.luau`](examples/BasicUsage.luau) for a working example covering:
+
+- Tier progression
+- Three-of-a-kind merge validation
+- Configuration validation
+- Compact number formatting
+
+Run the example using the Luau CLI:
+
+```bash
+luau examples/BasicUsage.luau
+```
 ## Run tests
 
 The test file is a lightweight Luau script. Run it in a Luau environment that
