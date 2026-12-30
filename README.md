@@ -20,17 +20,19 @@ Reusable Luau utilities and examples for Roblox game developers.
 
 ## Project layout
 
-src/
-  TierUtils.luau
-  MergeUtils.luau
-  ConfigValidator.luau
-  NumberFormat.luau
-tests/
-  run.luau
-examples/
-  BasicUsage.luau
-LICENSE
-CONTRIBUTING.md
+farm-merge-developer-toolkit/
+├── src/
+│   ├── TierUtils.luau
+│   ├── MergeUtils.luau
+│   ├── ConfigValidator.luau
+│   └── NumberFormat.luau
+├── tests/
+│   └── run.luau
+├── examples/
+│   └── BasicUsage.luau
+├── LICENSE
+├── CONTRIBUTING.md
+└── README.md
 
 ## Use in Roblox Studio
 
