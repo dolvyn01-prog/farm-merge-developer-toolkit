@@ -20,7 +20,6 @@ Reusable Luau utilities and examples for Roblox game developers.
 
 ## Project layout
 
-```text
 src/
   TierUtils.luau
   MergeUtils.luau
@@ -28,9 +27,10 @@ src/
   NumberFormat.luau
 tests/
   run.luau
+examples/
+  BasicUsage.luau
 LICENSE
 CONTRIBUTING.md
-```
 
 ## Use in Roblox Studio
 
