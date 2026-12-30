@@ -45,18 +45,28 @@ The `examples/` folder contains practical examples demonstrating how to use the 
 
 ### Basic usage
 
-See [`examples/BasicUsage.luau`](examples/BasicUsage.luau) for a working example covering:
+The [BasicUsage.luau](examples/BasicUsage.luau) example demonstrates:
 
-- Tier progression
-- Three-of-a-kind merge validation
-- Configuration validation
-- Compact number formatting
+- Getting the next tier.
+- Checking whether three matching animals can merge.
+- Validating an animal configuration.
+- Formatting large numbers.
 
 Run the example using the Luau CLI:
 
 ```bash
 luau examples/BasicUsage.luau
 ```
+
+Expected output:
+
+```text
+Next tier: Silver
+Can merge: true
+Configuration valid: true
+Formatted price: 1.5M
+```
+
 ## Run tests
 
 The test file is a lightweight Luau script. Run it in a Luau environment that
